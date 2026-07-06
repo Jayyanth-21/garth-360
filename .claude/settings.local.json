@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Read(//c/Users/KothaJayyanthYadav/AppData/Local/Temp/claude/C--Users-KothaJayyanthYadav-api-test-suite/df5ea9a5-f668-4b33-a4a1-fb36f4eadf30/scratchpad/**)",
+      "Bash(npm install *)"
+    ]
+  }
+}
